@@ -1,0 +1,15 @@
+company,sector,headquarters,revenue_2023_musd,revenue_2024_musd,net_income_2024_musd,employees
+Aster Labs,Technology,Austin,840,"1,032",121,"3,200"
+Bluepeak Energy,Energy,Denver,"4,210","3,987",402,"8,900"
+Cobalt Systems,Technology,Seattle,"2,150","2,467",389,"7,400"
+Dunmore Foods,Consumer,Chicago,"3,120","3,274",188,"15,200"
+Everline Health,Health,Boston,"1,875","2,090",143,"6,100"
+Fernwood Retail,Consumer,Portland,"2,980","2,845",-64,"21,800"
+Granite Logistics,Industrial,Dallas,"1,640","1,712",97,"5,600"
+Helio Robotics,Technology,Austin,312,498,-41,"1,150"
+Ivory Bank,Finance,New York,"5,230","5,611","1,204","12,400"
+Juniper Software,Technology,Raleigh,"1,480","1,599",312,"4,300"
+Kestrel Motors,Consumer,Detroit,"6,120","6,388",255,
+Lumen Media,Media,Los Angeles,,720,38,"1,900"
+Marlow Pharma,Health,San Diego,"2,410","2,298",,"5,300"
+Northwind Cloud,Technology,Austin,"2,760","3,541",467,"8,100"

@@ -1,0 +1,61 @@
+student_id,name,major,class_year,gpa,credits,scholarship
+S001,Priya Raman,Computer Science,Senior,3.82,104,Yes
+S002,Marcus Lee,Mathematics,Junior,3.41,77,No
+S003,Elena Petrova,Biology,Sophomore,3.67,48,Yes
+S004,Jamal Carter,Economics,Senior,3.12,98,No
+S005,Noor Haddad,Mathematics,Senior,4.0,112,Yes
+S006,Ava Gupta,Computer Science,Senior,3.06,101,No
+S007,Omar Gupta,Computer Science,Sophomore,3.25,34,No
+S008,Hugo Gupta,Biology,Junior,2.84,64,No
+S009,Jonah Evans,Biology,Freshman,2.66,11,No
+S010,Mina Alvarez,Biology,Freshman,3.79,23,Yes
+S011,Kira Gupta,Psychology,Sophomore,3.28,32,No
+S012,Grace Haines,Mathematics,Junior,3.13,82,Yes
+S013,Omar Fischer,Computer Science,Junior,2.3,81,No
+S014,Carmen Alvarez,Economics,Freshman,3.5,27,No
+S015,Isla Jensen,Mathematics,Freshman,,12,No
+S016,Carmen Ito,Mathematics,Freshman,3.07,8,No
+S017,Hugo Jensen,Computer Science,Junior,3.09,83,No
+S018,Jonah Gupta,Computer Science,Senior,2.45,114,No
+S019,Emi Fischer,Biology,Junior,3.49,75,Yes
+S020,Emi Brooks,Psychology,Freshman,2.62,8,No
+S021,Diego Chen,Computer Science,Junior,3.21,81,No
+S022,Kira Fischer,Psychology,Sophomore,3.21,45,No
+S023,Sami Fischer,Computer Science,Junior,2.82,68,Yes
+S024,Emi Evans,Computer Science,Senior,3.43,96,No
+S025,Quinn Dubois,Computer Science,Junior,2.54,64,No
+S026,Quinn Alvarez,Computer Science,Freshman,2.95,5,Yes
+S027,Mina Fischer,Computer Science,Senior,2.2,96,No
+S028,Nico Dubois,Computer Science,Senior,2.86,116,No
+S029,Mina Jensen,Computer Science,Senior,2.85,116,Yes
+S030,Rosa Gupta,Computer Science,Freshman,3.05,20,No
+S031,Sami Haines,Mathematics,Freshman,2.89,12,No
+S032,Jonah Brooks,Economics,Freshman,3.24,25,Yes
+S033,Grace Jensen,Biology,Freshman,2.87,20,No
+S034,Kira Jensen,Computer Science,Junior,3.82,75,Yes
+S035,Quinn Jensen,Economics,Freshman,3.04,17,No
+S036,Grace Ito,Biology,Sophomore,3.31,46,No
+S037,Hugo Ito,Computer Science,Sophomore,3.92,55,No
+S038,Omar Jensen,Mathematics,Sophomore,,34,No
+S039,Jonah Dubois,Mathematics,Sophomore,3.71,59,Yes
+S040,Emi Gupta,Computer Science,Junior,2.61,83,No
+S041,Hugo Alvarez,Computer Science,Freshman,3.34,28,No
+S042,Diego Fischer,Economics,Freshman,3.72,10,Yes
+S043,Rosa Ito,Computer Science,Freshman,3.13,2,Yes
+S044,Nico Evans,Biology,Junior,2.52,60,Yes
+S045,Omar Chen,Computer Science,Freshman,2.98,1,Yes
+S046,Isla Fischer,Biology,Junior,2.84,76,No
+S047,Kira Ito,Psychology,Senior,2.34,105,No
+S048,Ben Jensen,Biology,Freshman,3.22,26,No
+S049,Grace Dubois,Biology,Sophomore,2.75,56,No
+S050,Kira Alvarez,Economics,Junior,3.04,88,No
+S051,Liam Dubois,Economics,Junior,3.58,77,No
+S052,Jonah Chen,Biology,Senior,3.36,109,No
+S053,Farid Brooks,Biology,Freshman,3.7,12,No
+S054,Sami Dubois,Computer Science,Freshman,2.56,17,No
+S055,Diego Alvarez,Computer Science,Senior,3.24,105,No
+S056,Mina Gupta,Psychology,Junior,2.49,75,No
+S057,Ava Ito,Computer Science,Freshman,3.51,19,Yes
+S058,Carmen Jensen,Computer Science,Junior,3.7,66,Yes
+S059,Pia Ito,Mathematics,Freshman,3.73,10,No
+S060,Farid Fischer,Mathematics,Sophomore,3.06,33,No

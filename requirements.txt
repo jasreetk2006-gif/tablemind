@@ -1,0 +1,3 @@
+pandas>=2.2        # table loading and all deterministic computation
+requests>=2.31     # HTTP calls to the model API (no vendor SDKs needed)
+streamlit>=1.50    # web interface
